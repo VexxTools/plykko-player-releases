@@ -18,14 +18,14 @@ To make Plykko Player open your music and videos by default: **Settings → Apps
 
 Plykko Player checks this page once when it starts and offers new versions in the app. The download is checked against its SHA-256 before it runs. You can turn the check off in **Settings → About**; it's the only thing the app ever sends over the internet, and it sends nothing about you or your files.
 
-**Coming from VexxPlayer 1.4.x?** Plykko Player is the new name for VexxPlayer. Install 1.5.0 once by hand: it replaces VexxPlayer and keeps your library, playlists and settings. After that, updates arrive in the app.
+**On VexxPlayer 1.4.x, or Plykko Player 1.5.0 or 1.5.1?** Install the latest version once by hand. Those versions can't install updates themselves: 1.4.x doesn't check this page, and in 1.5.0 and 1.5.1 the Install button closes the app without updating. The installer replaces the old version and keeps your library, playlists and settings. From 1.5.2 on, updates install from inside the app.
 
 ## Check a download (optional)
 
 Each release lists the installer's SHA-256. In PowerShell:
 
 ```powershell
-Get-FileHash .\PlykkoPlayer-Setup-1.5.0.exe
+Get-FileHash .\PlykkoPlayer-Setup-1.5.2.exe
 ```
 
 The hash should match the one on the release.
