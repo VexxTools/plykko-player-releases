@@ -25,7 +25,7 @@ Plykko Player checks this page once when it starts and offers new versions in th
 Each release lists the installer's SHA-256. In PowerShell:
 
 ```powershell
-Get-FileHash .\PlykkoPlayer-Setup-1.5.2.exe
+Get-FileHash .\PlykkoPlayer-Setup-1.5.3.exe
 ```
 
 The hash should match the one on the release.
